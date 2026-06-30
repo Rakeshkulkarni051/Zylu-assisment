@@ -225,9 +225,9 @@ The assignment explicitly states that the backend and database are of the candid
 
 - **Zero setup for the reviewer** — Firestore is cloud-hosted, so the application runs immediately after `flutter pub get` and `flutter run`, with no need to install XAMPP, configure PHP, set up Apache, or import SQL files.
 - **Real-time data sync** — Firestore streams allow the UI to update instantly when data changes, which directly improved the demo experience for this assignment.
-- **Time efficiency within the 48-hour window** — This allowed full focus to be placed on Flutter architecture, clean code, and UI quality, which is what the assignment is primarily evaluating, rather than spending time on backend server setup.
+- **Time efficiency within the 48-hour window** — This allowed full focus to be placed on architecture, clean code, and UI quality, rather than spending time on backend server setup.
 
-This decision was made with the understanding that in a production environment requiring relational data, complex joins, or SQL-based reporting, a PHP Laravel and MySQL backend would be a more suitable choice. The architecture used in this project (Repository Pattern) is designed specifically so that this transition would require changes only in the Service layer, with no changes needed to the UI, ViewModel, or business logic.
+This decision was made with the understanding that in a production environment requiring relational data, complex joins, or SQL-based reporting, a PHP Laravel and MySQL backend would be a more suitable choice. The architecture was intentionally designed to allow backend replacement without affecting business logic or UI. The Repository Pattern used in this project ensures that this transition would require changes only in the Service layer, with no changes needed to the UI, ViewModel, or business logic.
 
 ---
 
@@ -250,3 +250,7 @@ The following improvements would be the natural next steps if this application w
 
 **Rakesh Kulkarni**
 Flutter Developer Candidate — Zylu
+
+---
+
+Thank you for reviewing this submission. I appreciate the opportunity to complete this assignment and look forward to discussing the implementation and architectural decisions during the technical interview.
