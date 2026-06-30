@@ -38,18 +38,32 @@ class EmployeeCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: AppConstants.bgCard,
         borderRadius: BorderRadius.circular(AppConstants.radiusL),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withOpacity(0.05),
-            blurRadius: 16,
-            offset: const Offset(0, 4),
-          ),
-        ],
+        boxShadow: isEligible
+            ? [
+                BoxShadow(
+                  color: AppConstants.activeGreen.withOpacity(0.25),
+                  blurRadius: 24,
+                  spreadRadius: 1,
+                  offset: const Offset(0, 6),
+                ),
+                BoxShadow(
+                  color: Colors.black.withOpacity(0.04),
+                  blurRadius: 12,
+                  offset: const Offset(0, 2),
+                ),
+              ]
+            : [
+                BoxShadow(
+                  color: Colors.black.withOpacity(0.05),
+                  blurRadius: 16,
+                  offset: const Offset(0, 4),
+                ),
+              ],
         border: Border.all(
           color: isEligible
-              ? AppConstants.activeGreen.withOpacity(0.3)
+              ? AppConstants.activeGreen.withOpacity(0.5)
               : Colors.grey.withOpacity(0.08),
-          width: isEligible ? 1.2 : 1,
+          width: isEligible ? 1.5 : 1,
         ),
       ),
       child: Material(
