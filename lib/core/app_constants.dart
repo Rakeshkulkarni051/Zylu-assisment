@@ -53,4 +53,15 @@ class AppConstants {
   static const Duration splashDuration = Duration(seconds: 3);
   static const Duration animationFast = Duration(milliseconds: 300);
   static const Duration animationMedium = Duration(milliseconds: 600);
+
+  static const List<String> avatarPalette = [
+    '#6C63FF',
+    '#00C9A7',
+    '#FF6584',
+    '#FFB800',
+    '#4D96FF',
+    '#FF7849',
+    '#9B5DE5',
+    '#00BBF9',
+  ];
 }
