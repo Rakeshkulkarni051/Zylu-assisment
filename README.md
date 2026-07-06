@@ -251,6 +251,6 @@ The following improvements would be the natural next steps if this application w
 **Rakesh Kulkarni**
 Flutter Developer Candidate — Zylu
 
----
+----
 
 Thank you for reviewing this submission. I appreciate the opportunity to complete this assignment and look forward to discussing the implementation and architectural decisions during the technical interview.
