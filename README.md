@@ -1,4 +1,4 @@
-# Zylu HR — Employee Management Application
+# Zylu HR — Employee Management Application.
 
 A Flutter application built as part of the Flutter Developer coding assignment for Zylu. The application displays employee records fetched from a cloud database and flags employees who have completed 5 or more years of service and are currently active.
 
